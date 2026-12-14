@@ -33,6 +33,19 @@
               "size": 95
             }
           ]
+        },
+        "768x552": {
+          "version": "2459ffc411c2",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 55358
+            },
+            {
+              "name": "theme.bin",
+              "size": 95
+            }
+          ]
         }
       }
     },
@@ -62,6 +75,19 @@
             {
               "name": "bg.bmp",
               "size": 53918
+            },
+            {
+              "name": "theme.bin",
+              "size": 96
+            }
+          ]
+        },
+        "768x552": {
+          "version": "404c5997ad81",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 55358
             },
             {
               "name": "theme.bin",
@@ -103,6 +129,19 @@
               "size": 159
             }
           ]
+        },
+        "768x552": {
+          "version": "6f67319f7220",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 55358
+            },
+            {
+              "name": "theme.bin",
+              "size": 159
+            }
+          ]
         }
       }
     },
@@ -136,6 +175,23 @@
             {
               "name": "bg.bmp",
               "size": 53918
+            },
+            {
+              "name": "f0.cpfont",
+              "size": 17398
+            },
+            {
+              "name": "theme.bin",
+              "size": 105
+            }
+          ]
+        },
+        "768x552": {
+          "version": "1390331b7bed",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 55358
             },
             {
               "name": "f0.cpfont",
@@ -189,6 +245,23 @@
               "size": 105
             }
           ]
+        },
+        "768x552": {
+          "version": "cbb2d8c7f5c0",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 55358
+            },
+            {
+              "name": "f0.cpfont",
+              "size": 17398
+            },
+            {
+              "name": "theme.bin",
+              "size": 105
+            }
+          ]
         }
       }
     },
@@ -218,6 +291,19 @@
             {
               "name": "bg.bmp",
               "size": 53918
+            },
+            {
+              "name": "theme.bin",
+              "size": 32
+            }
+          ]
+        },
+        "768x552": {
+          "version": "cc754fa3930e",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 55358
             },
             {
               "name": "theme.bin",
@@ -265,6 +351,27 @@
             {
               "name": "mask.bmp",
               "size": 53918
+            },
+            {
+              "name": "f0.cpfont",
+              "size": 24423
+            },
+            {
+              "name": "theme.bin",
+              "size": 105
+            }
+          ]
+        },
+        "768x552": {
+          "version": "16e238ab3152",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 55358
+            },
+            {
+              "name": "mask.bmp",
+              "size": 55358
             },
             {
               "name": "f0.cpfont",
@@ -334,6 +441,31 @@
               "size": 488
             }
           ]
+        },
+        "768x552": {
+          "version": "0d118760f904",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 55358
+            },
+            {
+              "name": "mask.bmp",
+              "size": 55358
+            },
+            {
+              "name": "f0.cpfont",
+              "size": 38803
+            },
+            {
+              "name": "f1.cpfont",
+              "size": 14228
+            },
+            {
+              "name": "theme.bin",
+              "size": 488
+            }
+          ]
         }
       }
     },
@@ -375,6 +507,31 @@
             {
               "name": "bg.bmp",
               "size": 52862
+            },
+            {
+              "name": "f0.cpfont",
+              "size": 35975
+            },
+            {
+              "name": "f1.cpfont",
+              "size": 23044
+            },
+            {
+              "name": "f2.cpfont",
+              "size": 38803
+            },
+            {
+              "name": "theme.bin",
+              "size": 520
+            }
+          ]
+        },
+        "768x552": {
+          "version": "b0c5be68f010",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 53054
             },
             {
               "name": "f0.cpfont",
@@ -452,6 +609,31 @@
               "size": 706
             }
           ]
+        },
+        "768x552": {
+          "version": "5af9f9adf823",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 53054
+            },
+            {
+              "name": "f0.cpfont",
+              "size": 27522
+            },
+            {
+              "name": "f1.cpfont",
+              "size": 15248
+            },
+            {
+              "name": "f2.cpfont",
+              "size": 13000
+            },
+            {
+              "name": "theme.bin",
+              "size": 706
+            }
+          ]
         }
       }
     },
@@ -493,6 +675,31 @@
             {
               "name": "bg.bmp",
               "size": 53918
+            },
+            {
+              "name": "f0.cpfont",
+              "size": 32405
+            },
+            {
+              "name": "f1.cpfont",
+              "size": 22692
+            },
+            {
+              "name": "f2.cpfont",
+              "size": 551
+            },
+            {
+              "name": "theme.bin",
+              "size": 1121
+            }
+          ]
+        },
+        "768x552": {
+          "version": "5fb1fc207ad9",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 55358
             },
             {
               "name": "f0.cpfont",
@@ -570,6 +777,31 @@
               "size": 1047
             }
           ]
+        },
+        "768x552": {
+          "version": "591b53761b1f",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 55358
+            },
+            {
+              "name": "f0.cpfont",
+              "size": 28958
+            },
+            {
+              "name": "f1.cpfont",
+              "size": 22692
+            },
+            {
+              "name": "f2.cpfont",
+              "size": 63130
+            },
+            {
+              "name": "theme.bin",
+              "size": 1047
+            }
+          ]
         }
       }
     },
@@ -607,6 +839,27 @@
             {
               "name": "bg.bmp",
               "size": 52862
+            },
+            {
+              "name": "f0.cpfont",
+              "size": 75082
+            },
+            {
+              "name": "f1.cpfont",
+              "size": 35975
+            },
+            {
+              "name": "theme.bin",
+              "size": 1144
+            }
+          ]
+        },
+        "768x552": {
+          "version": "65e7dc7101ad",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 53054
             },
             {
               "name": "f0.cpfont",
@@ -662,6 +915,31 @@
             {
               "name": "bg.bmp",
               "size": 53918
+            },
+            {
+              "name": "f0.cpfont",
+              "size": 22703
+            },
+            {
+              "name": "f1.cpfont",
+              "size": 52415
+            },
+            {
+              "name": "f2.cpfont",
+              "size": 35975
+            },
+            {
+              "name": "theme.bin",
+              "size": 944
+            }
+          ]
+        },
+        "768x552": {
+          "version": "958a5192370c",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 55358
             },
             {
               "name": "f0.cpfont",
@@ -739,6 +1017,31 @@
               "size": 618
             }
           ]
+        },
+        "768x552": {
+          "version": "fbaafb33bf6a",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 55358
+            },
+            {
+              "name": "f0.cpfont",
+              "size": 41736
+            },
+            {
+              "name": "f1.cpfont",
+              "size": 20381
+            },
+            {
+              "name": "f2.cpfont",
+              "size": 74615
+            },
+            {
+              "name": "theme.bin",
+              "size": 618
+            }
+          ]
         }
       }
     },
@@ -776,6 +1079,27 @@
             {
               "name": "bg.bmp",
               "size": 53918
+            },
+            {
+              "name": "f0.cpfont",
+              "size": 35975
+            },
+            {
+              "name": "f1.cpfont",
+              "size": 38803
+            },
+            {
+              "name": "theme.bin",
+              "size": 786
+            }
+          ]
+        },
+        "768x552": {
+          "version": "666c6b213514",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 55358
             },
             {
               "name": "f0.cpfont",
@@ -831,6 +1155,31 @@
             {
               "name": "bg.bmp",
               "size": 53918
+            },
+            {
+              "name": "f0.cpfont",
+              "size": 29875
+            },
+            {
+              "name": "f1.cpfont",
+              "size": 57548
+            },
+            {
+              "name": "f2.cpfont",
+              "size": 17398
+            },
+            {
+              "name": "theme.bin",
+              "size": 1241
+            }
+          ]
+        },
+        "768x552": {
+          "version": "d1b9d0f56959",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 55358
             },
             {
               "name": "f0.cpfont",
@@ -908,6 +1257,31 @@
               "size": 681
             }
           ]
+        },
+        "768x552": {
+          "version": "1f296807b971",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 53054
+            },
+            {
+              "name": "f0.cpfont",
+              "size": 38803
+            },
+            {
+              "name": "f1.cpfont",
+              "size": 9795
+            },
+            {
+              "name": "f2.cpfont",
+              "size": 31372
+            },
+            {
+              "name": "theme.bin",
+              "size": 681
+            }
+          ]
         }
       }
     },
@@ -949,6 +1323,31 @@
             {
               "name": "bg.bmp",
               "size": 53918
+            },
+            {
+              "name": "f0.cpfont",
+              "size": 18638
+            },
+            {
+              "name": "f1.cpfont",
+              "size": 93265
+            },
+            {
+              "name": "f2.cpfont",
+              "size": 28628
+            },
+            {
+              "name": "theme.bin",
+              "size": 727
+            }
+          ]
+        },
+        "768x552": {
+          "version": "d42f28b73415",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 55358
             },
             {
               "name": "f0.cpfont",
@@ -1023,6 +1422,27 @@
               "size": 733
             }
           ]
+        },
+        "768x552": {
+          "version": "95d08e5edc91",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 55358
+            },
+            {
+              "name": "f0.cpfont",
+              "size": 8090
+            },
+            {
+              "name": "f1.cpfont",
+              "size": 75082
+            },
+            {
+              "name": "theme.bin",
+              "size": 733
+            }
+          ]
         }
       }
     },
@@ -1076,6 +1496,39 @@
             {
               "name": "front.bmp",
               "size": 53918
+            },
+            {
+              "name": "f0.cpfont",
+              "size": 31006
+            },
+            {
+              "name": "f1.cpfont",
+              "size": 21331
+            },
+            {
+              "name": "f2.cpfont",
+              "size": 17398
+            },
+            {
+              "name": "f3.cpfont",
+              "size": 38803
+            },
+            {
+              "name": "theme.bin",
+              "size": 594
+            }
+          ]
+        },
+        "768x552": {
+          "version": "af2a021c6d6d",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 55358
+            },
+            {
+              "name": "front.bmp",
+              "size": 55358
             },
             {
               "name": "f0.cpfont",
