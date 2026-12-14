@@ -17,7 +17,7 @@ import { serve, launch } from './browser.mjs';
 import { listThemes, themeFiles } from './themes.mjs';
 
 // Build keys are the panel's native size, long side first.
-const BUILDS = { '800x480': [800, 480], '792x528': [792, 528] };
+const BUILDS = { '800x480': [800, 480], '792x528': [792, 528], '768x552': [768, 552] };
 // Sample values are taken at a fixed time so previews don't change run to run.
 const SAMPLE_NOW = Date.UTC(2026, 9, 17, 22, 41) / 1000;
 

@@ -1,7 +1,7 @@
 # Adding a theme to the store
 
 1. Make it in the [bench](https://insiderphd.github.io/katiepoint-sleep-themes/bench/) and
-   check it on both devices (the Device menu: X4 and X3) with no errors in Checks.
+   check it on each screen size (the Device menu: X4, X3 and EEGO A4) with no errors in Checks.
 2. Make a folder `themes/<id>/`. The id is lowercase letters, digits and `-`, up to 31
    characters; it is the folder name on the reader's SD card.
 3. Put the bench's `theme.html` in it, with any SVG or image files it uses. Inter and the
@@ -34,14 +34,15 @@
    plugin" with the link, or what's still missing on that reader. Plugins only run on the
    X4 Pro, X4C and Picco. Plugins kept in this repo live in `plugins/<id>/`.
 
-5. Run `npm install` and `npm run check` (the bench's checks at both screen sizes), then
+5. Run `npm install` and `npm run check` (the bench's checks at every screen size), then
    `npm run build` to see `dist/<size>/<id>/preview.png`.
 6. Open a pull request. The Action rebuilds `dist/` and the bench when it merges; don't
    hand-edit either.
 
 Things that keep a theme working on every reader:
 
-- Lay out with flex and percentages: the X3 screen is 528×792, the others 480×800.
+- Lay out with flex and percentages: the X3 screen is 528×792, the EEGO A4's is 552×768,
+  the others 480×800.
 - At most 4 live font/size pairs, 64 live elements and 4096 bytes of templates.
 - `data-glyphs="digits"` on big numbers.
 - Live text off greyscale images, and overlay themes with no page background.

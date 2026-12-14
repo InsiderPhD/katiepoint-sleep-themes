@@ -1,4 +1,4 @@
-// Loads every theme in the bench at both screen sizes, prints the bench's own
+// Loads every theme in the bench at every screen size, prints the bench's own
 // checks (errors fail the run) and saves a screenshot of each preview to
 // out/check/<device>/<id>.png.
 //   node tools/check-themes.mjs [id ...]
@@ -16,7 +16,7 @@ page.on('pageerror', (e) => console.error('bench error:', e.message));
 await page.goto(server.url + '/index.html', { waitUntil: 'networkidle0' });
 
 let failed = 0;
-for (const device of ['x4', 'x3']) {
+for (const device of ['x4', 'x3', 'eego_a4']) {
   mkdirSync(`out/check/${device}`, { recursive: true });
   for (const t of themes) {
     await page.evaluate((id, dev) => {
