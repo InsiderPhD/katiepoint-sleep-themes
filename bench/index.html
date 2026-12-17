@@ -318,6 +318,8 @@
         <option value="dark">Sleeping, dark</option>
         <option value="light">Sleeping, light</option>
         <option value="blank">Blank</option>
+        <option value="highlight">Recent highlight, light</option>
+        <option value="highlight-dark">Recent highlight, dark</option>
         <option value="page-overlay">Page with a moon (overlay)</option>
         <option value="stats-overlay">Page with your stats (overlay)</option>
         <option value="bookmark">Bookmark (landscape)</option>
@@ -501,6 +503,10 @@ const VARS = [
   ['sleep.image', 'img'],
 ];
 VARS.push(['device.model', 't'], ['device.firmware', 't'], ['device.charging', 'n'], ['time.zone', 't']);
+// One of the five newest highlights of the most recently read book that has
+// any, picked at random each sleep (the device's SleepHighlight). One paragraph;
+// an element shows up to its first 191 bytes.
+VARS.push(['highlight.text', 't'], ['highlight.chapter', 't'], ['highlight.book', 't'], ['highlight.author', 't']);
 // Recently opened books, most recent first (the home screen's recents list).
 VARS.push(['recent.count', 'n']);
 for (let n = 1; n <= 10; n++) VARS.push([`recent.${n}.title`, 't'], [`recent.${n}.author`, 't'], [`recent.${n}.progress`, 'n'], [`recent.${n}.cover`, 'img']);
@@ -820,6 +826,8 @@ const BASE = {
   'book.started': day(2026, 10, 17), 'book.finished': null, 'book.clippings': 31, 'book.cover': true,
   'time.now': null, 'device.battery': 82, 'device.contact': 'If found, please return to Katie',
   'sleep.image': true,
+  'highlight.text': 'No one would have believed in the last years of the nineteenth century that this world was being watched keenly and closely by intelligences greater than man\u2019s.',
+  'highlight.chapter': 'The Eve of the War', 'highlight.book': 'The War of the Worlds', 'highlight.author': 'H. G. Wells',
 };
 const SCENARIOS = {
   bookworm: BASE,
@@ -838,7 +846,8 @@ const SCENARIOS = {
     'book.title': 'The Fellowship of the Ring', 'book.author': 'J. R. R. Tolkien', 'book.chapter': 'A Long-expected Party',
     'book.progress': 3, 'book.chapter_progress': 55, 'book.time_minutes': 151, 'book.time': '2h 31m',
     'book.sessions': 9, 'book.time_left_minutes': 1840, 'book.time_left': '30h 40m', 'book.days_reading': 5,
-    'book.started': day(2026, 10, 25), 'book.clippings': 2,
+    'book.started': day(2026, 10, 25), 'book.clippings': 0,
+    'highlight.text': '', 'highlight.chapter': '', 'highlight.book': '', 'highlight.author': '',
   },
   nobook: {
     ...BASE,
@@ -923,6 +932,16 @@ const STARTERS = {
     "name": "blank",
     "assets": {},
     "html": "<!DOCTYPE html>\n<html data-kp-orientation=\"portrait\">\n<head>\n<meta charset=\"UTF-8\">\n<style>\n  html, body { margin: 0; height: 100%; }\n  body { background: #fff; }\n<\/style>\n<\/head>\n<body>\n<!-- Nothing: a blank page. -->\n<\/body>\n<\/html>\n"
+  },
+  "highlight": {
+    "name": "highlight",
+    "assets": {},
+    "html": "<!DOCTYPE html>\n<html data-kp-orientation=\"portrait\" data-kp-dither=\"threshold\">\n<head>\n<meta charset=\"UTF-8\">\n<!--\n  Recent highlight: one of the five newest highlights of the book you read last\n  (the open book first, then your recents), a different one most sleeps, with\n  its book underneath. The firmware draws the same screen itself until this is\n  downloaded; this copy shows up to the first 191 bytes of a long highlight.\n\n  Live fonts: Inter Regular 26 (highlight), Inter Bold 22 (book),\n  Inter Regular 18 (author, chapter, hint). Three of the four allowed.\n-->\n<style>\n  @font-face { font-family: Inter; font-weight: 400; src: url(Inter-Regular.ttf); }\n  @font-face { font-family: Inter; font-weight: 700; src: url(Inter-Bold.ttf); }\n  html, body { margin: 0; height: 100%; }\n  body { background: #fff; color: #000; font-family: Inter, sans-serif; }\n  .page { position: absolute; left: 40px; right: 40px; top: 56px; bottom: 56px; display: flex; flex-direction: column; }\n  .mark { font-size: 120px; font-weight: 700; line-height: 100px; height: 64px; overflow: hidden; }\n  .quote { margin-top: 18px; font-size: 26px; line-height: 38px; }\n  .hint { margin-top: 18px; font-size: 18px; line-height: 27px; }\n  .foot { margin-top: auto; }\n  .rule { width: 56px; border-top: 3px solid #000; }\n  .book { margin-top: 18px; font-size: 22px; font-weight: 700; line-height: 30px; }\n  .small { margin-top: 4px; font-size: 18px; line-height: 26px; }\n<\/style>\n<\/head>\n<body>\n<div class=\"page\">\n  <div class=\"mark\">&ldquo;<\/div>\n  <div class=\"quote\" data-var=\"highlight.text\" data-max-lines=\"8\" data-overflow=\"ellipsis\" data-hide-if-empty>No one would have believed in the last years of the nineteenth century that this world was being watched keenly and closely by intelligences greater than man&rsquo;s.<\/div>\n  <!-- Empty (nothing drawn) once there is a highlight. No hide-if-empty:\n       that would hide it exactly when the highlight is missing. -->\n  <div class=\"hint\" data-template=\"{{highlight.text ? &quot;&quot; : &quot;Highlight a passage while you read and it shows here when the reader sleeps.&quot;}}\"\n       data-max-lines=\"3\">Highlight a passage while you read and it shows here when the reader sleeps.<\/div>\n  <div class=\"foot\">\n    <div class=\"rule\"><\/div>\n    <div class=\"book\" data-var=\"highlight.book\" data-max-lines=\"2\" data-overflow=\"ellipsis\" data-hide-if-empty>The War of the Worlds<\/div>\n    <div class=\"small\" data-var=\"highlight.author\" data-overflow=\"ellipsis\" data-hide-if-empty>H. G. Wells<\/div>\n    <div class=\"small\" data-var=\"highlight.chapter\" data-overflow=\"ellipsis\" data-hide-if-empty>The Eve of the War<\/div>\n  <\/div>\n<\/div>\n<\/body>\n<\/html>\n"
+  },
+  "highlight-dark": {
+    "name": "highlight-dark",
+    "assets": {},
+    "html": "<!DOCTYPE html>\n<html data-kp-orientation=\"portrait\" data-kp-dither=\"threshold\">\n<head>\n<meta charset=\"UTF-8\">\n<!--\n  Recent highlight: one of the five newest highlights of the book you read last\n  (the open book first, then your recents), a different one most sleeps, with\n  its book underneath. The firmware draws the same screen itself until this is\n  downloaded; this copy shows up to the first 191 bytes of a long highlight.\n\n  Live fonts: Inter Regular 26 (highlight), Inter Bold 22 (book),\n  Inter Regular 18 (author, chapter, hint). Three of the four allowed.\n-->\n<style>\n  @font-face { font-family: Inter; font-weight: 400; src: url(Inter-Regular.ttf); }\n  @font-face { font-family: Inter; font-weight: 700; src: url(Inter-Bold.ttf); }\n  html, body { margin: 0; height: 100%; }\n  body { background: #000; color: #fff; font-family: Inter, sans-serif; }\n  .page { position: absolute; left: 40px; right: 40px; top: 56px; bottom: 56px; display: flex; flex-direction: column; }\n  .mark { font-size: 120px; font-weight: 700; line-height: 100px; height: 64px; overflow: hidden; }\n  .quote { margin-top: 18px; font-size: 26px; line-height: 38px; }\n  .hint { margin-top: 18px; font-size: 18px; line-height: 27px; }\n  .foot { margin-top: auto; }\n  .rule { width: 56px; border-top: 3px solid #fff; }\n  .book { margin-top: 18px; font-size: 22px; font-weight: 700; line-height: 30px; }\n  .small { margin-top: 4px; font-size: 18px; line-height: 26px; }\n<\/style>\n<\/head>\n<body>\n<div class=\"page\">\n  <div class=\"mark\">&ldquo;<\/div>\n  <div class=\"quote\" data-var=\"highlight.text\" data-max-lines=\"8\" data-overflow=\"ellipsis\" data-hide-if-empty>No one would have believed in the last years of the nineteenth century that this world was being watched keenly and closely by intelligences greater than man&rsquo;s.<\/div>\n  <!-- Empty (nothing drawn) once there is a highlight. No hide-if-empty:\n       that would hide it exactly when the highlight is missing. -->\n  <div class=\"hint\" data-template=\"{{highlight.text ? &quot;&quot; : &quot;Highlight a passage while you read and it shows here when the reader sleeps.&quot;}}\"\n       data-max-lines=\"3\">Highlight a passage while you read and it shows here when the reader sleeps.<\/div>\n  <div class=\"foot\">\n    <div class=\"rule\"><\/div>\n    <div class=\"book\" data-var=\"highlight.book\" data-max-lines=\"2\" data-overflow=\"ellipsis\" data-hide-if-empty>The War of the Worlds<\/div>\n    <div class=\"small\" data-var=\"highlight.author\" data-overflow=\"ellipsis\" data-hide-if-empty>H. G. Wells<\/div>\n    <div class=\"small\" data-var=\"highlight.chapter\" data-overflow=\"ellipsis\" data-hide-if-empty>The Eve of the War<\/div>\n  <\/div>\n<\/div>\n<\/body>\n<\/html>\n"
   },
   "page-overlay": {
     "name": "page-overlay",

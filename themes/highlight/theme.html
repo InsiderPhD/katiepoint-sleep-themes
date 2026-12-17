@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html data-kp-orientation="portrait" data-kp-dither="threshold">
+<head>
+<meta charset="UTF-8">
+<!--
+  Recent highlight: one of the five newest highlights of the book you read last
+  (the open book first, then your recents), a different one most sleeps, with
+  its book underneath. The firmware draws the same screen itself until this is
+  downloaded; this copy shows up to the first 191 bytes of a long highlight.
+
+  Live fonts: Inter Regular 26 (highlight), Inter Bold 22 (book),
+  Inter Regular 18 (author, chapter, hint). Three of the four allowed.
+-->
+<style>
+  @font-face { font-family: Inter; font-weight: 400; src: url(Inter-Regular.ttf); }
+  @font-face { font-family: Inter; font-weight: 700; src: url(Inter-Bold.ttf); }
+  html, body { margin: 0; height: 100%; }
+  body { background: #fff; color: #000; font-family: Inter, sans-serif; }
+  .page { position: absolute; left: 40px; right: 40px; top: 56px; bottom: 56px; display: flex; flex-direction: column; }
+  .mark { font-size: 120px; font-weight: 700; line-height: 100px; height: 64px; overflow: hidden; }
+  .quote { margin-top: 18px; font-size: 26px; line-height: 38px; }
+  .hint { margin-top: 18px; font-size: 18px; line-height: 27px; }
+  .foot { margin-top: auto; }
+  .rule { width: 56px; border-top: 3px solid #000; }
+  .book { margin-top: 18px; font-size: 22px; font-weight: 700; line-height: 30px; }
+  .small { margin-top: 4px; font-size: 18px; line-height: 26px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="mark">&ldquo;</div>
+  <div class="quote" data-var="highlight.text" data-max-lines="8" data-overflow="ellipsis" data-hide-if-empty>No one would have believed in the last years of the nineteenth century that this world was being watched keenly and closely by intelligences greater than man&rsquo;s.</div>
+  <!-- Empty (nothing drawn) once there is a highlight. No hide-if-empty:
+       that would hide it exactly when the highlight is missing. -->
+  <div class="hint" data-template="{{highlight.text ? &quot;&quot; : &quot;Highlight a passage while you read and it shows here when the reader sleeps.&quot;}}"
+       data-max-lines="3">Highlight a passage while you read and it shows here when the reader sleeps.</div>
+  <div class="foot">
+    <div class="rule"></div>
+    <div class="book" data-var="highlight.book" data-max-lines="2" data-overflow="ellipsis" data-hide-if-empty>The War of the Worlds</div>
+    <div class="small" data-var="highlight.author" data-overflow="ellipsis" data-hide-if-empty>H. G. Wells</div>
+    <div class="small" data-var="highlight.chapter" data-overflow="ellipsis" data-hide-if-empty>The Eve of the War</div>
+  </div>
+</div>
+</body>
+</html>
