@@ -314,6 +314,174 @@
       }
     },
     {
+      "id": "highlight",
+      "name": "Recent highlight, light",
+      "description": "A passage you highlighted recently, with its book and chapter, a different one most times the reader sleeps.",
+      "orientation": "portrait",
+      "overlay": false,
+      "builds": {
+        "800x480": {
+          "version": "31ba51978571",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 48062
+            },
+            {
+              "name": "f0.cpfont",
+              "size": 28628
+            },
+            {
+              "name": "f1.cpfont",
+              "size": 17398
+            },
+            {
+              "name": "f2.cpfont",
+              "size": 24423
+            },
+            {
+              "name": "theme.bin",
+              "size": 458
+            }
+          ]
+        },
+        "792x528": {
+          "version": "253f5769b735",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 53918
+            },
+            {
+              "name": "f0.cpfont",
+              "size": 28628
+            },
+            {
+              "name": "f1.cpfont",
+              "size": 17398
+            },
+            {
+              "name": "f2.cpfont",
+              "size": 24423
+            },
+            {
+              "name": "theme.bin",
+              "size": 458
+            }
+          ]
+        },
+        "768x552": {
+          "version": "fc2421dcff04",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 55358
+            },
+            {
+              "name": "f0.cpfont",
+              "size": 28628
+            },
+            {
+              "name": "f1.cpfont",
+              "size": 17398
+            },
+            {
+              "name": "f2.cpfont",
+              "size": 24423
+            },
+            {
+              "name": "theme.bin",
+              "size": 458
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "highlight-dark",
+      "name": "Recent highlight, dark",
+      "description": "White on black: a passage you highlighted recently, with its book and chapter.",
+      "orientation": "portrait",
+      "overlay": false,
+      "builds": {
+        "800x480": {
+          "version": "a56efa663fd4",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 48062
+            },
+            {
+              "name": "f0.cpfont",
+              "size": 28628
+            },
+            {
+              "name": "f1.cpfont",
+              "size": 17398
+            },
+            {
+              "name": "f2.cpfont",
+              "size": 24423
+            },
+            {
+              "name": "theme.bin",
+              "size": 458
+            }
+          ]
+        },
+        "792x528": {
+          "version": "0758d7cc96cd",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 53918
+            },
+            {
+              "name": "f0.cpfont",
+              "size": 28628
+            },
+            {
+              "name": "f1.cpfont",
+              "size": 17398
+            },
+            {
+              "name": "f2.cpfont",
+              "size": 24423
+            },
+            {
+              "name": "theme.bin",
+              "size": 458
+            }
+          ]
+        },
+        "768x552": {
+          "version": "3b42d42547c2",
+          "files": [
+            {
+              "name": "bg.bmp",
+              "size": 55358
+            },
+            {
+              "name": "f0.cpfont",
+              "size": 28628
+            },
+            {
+              "name": "f1.cpfont",
+              "size": 17398
+            },
+            {
+              "name": "f2.cpfont",
+              "size": 24423
+            },
+            {
+              "name": "theme.bin",
+              "size": 458
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "page-overlay",
       "name": "Page with a moon",
       "description": "Leaves the page you were reading on screen, with a small moon and the time you put it down in the corner.",

@@ -62,6 +62,18 @@ book page: on the reader they sit on whatever page you were reading.
 <sub>A plain white screen.</sub>
 </td>
 <td align="center" valign="top" width="25%">
+<a href="dist/800x480/highlight/preview.png"><img src="dist/800x480/highlight/preview.png" width="180" alt="Recent highlight, light"></a><br>
+<b>Recent highlight, light</b><br><code>highlight</code> · <a href="dist/792x528/highlight/preview.png">X3</a><br>
+<sub>A passage you highlighted recently, with its book and chapter, a different one most times the reader sleeps.</sub>
+</td>
+<td align="center" valign="top" width="25%">
+<a href="dist/800x480/highlight-dark/preview.png"><img src="dist/800x480/highlight-dark/preview.png" width="180" alt="Recent highlight, dark"></a><br>
+<b>Recent highlight, dark</b><br><code>highlight-dark</code> · <a href="dist/792x528/highlight-dark/preview.png">X3</a><br>
+<sub>White on black: a passage you highlighted recently, with its book and chapter.</sub>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%">
 <a href="dist/800x480/page-overlay/preview.png"><img src="dist/800x480/page-overlay/preview.png" width="180" alt="Page with a moon"></a><br>
 <b>Page with a moon</b> <sub>overlay</sub><br><code>page-overlay</code> · <a href="dist/792x528/page-overlay/preview.png">X3</a><br>
 <sub>Leaves the page you were reading on screen, with a small moon and the time you put it down in the corner.</sub>
@@ -71,8 +83,6 @@ book page: on the reader they sit on whatever page you were reading.
 <b>Page with your stats</b> <sub>overlay</sub><br><code>stats-overlay</code> · <a href="dist/792x528/stats-overlay/preview.png">X3</a><br>
 <sub>Leaves the page on screen with a card of your streak, today's reading and your daily goal.</sub>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="25%">
 <a href="dist/800x480/habit/preview.png"><img src="dist/800x480/habit/preview.png" width="180" alt="Reading habit"></a><br>
 <b>Reading habit</b><br><code>habit</code> · <a href="dist/792x528/habit/preview.png">X3</a><br>
@@ -83,6 +93,8 @@ book page: on the reader they sit on whatever page you were reading.
 <b>Year in books</b><br><code>year-in-books</code> · <a href="dist/792x528/year-in-books/preview.png">X3</a><br>
 <sub>Books finished this year and this month, your most-read authors and the shelves you return to.</sub>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%">
 <a href="dist/800x480/reader-profile/preview.png"><img src="dist/800x480/reader-profile/preview.png" width="180" alt="Reader profile"></a><br>
 <b>Reader profile</b><br><code>reader-profile</code> · <a href="dist/792x528/reader-profile/preview.png">X3</a><br>
@@ -93,8 +105,6 @@ book page: on the reader they sit on whatever page you were reading.
 <b>Lights out</b><br><code>bedside-clock</code> · <a href="dist/792x528/bedside-clock/preview.png">X3</a><br>
 <sub>When you put the book down, big, with the date, battery and how far into the chapter you got.</sub>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="25%">
 <a href="dist/800x480/library-card/preview.png"><img src="dist/800x480/library-card/preview.png" width="180" alt="Library card"></a><br>
 <b>Library card</b><br><code>library-card</code> · <a href="dist/792x528/library-card/preview.png">X3</a><br>
@@ -105,6 +115,8 @@ book page: on the reader they sit on whatever page you were reading.
 <b>The Nightly Gazette</b><br><code>gazette</code> · <a href="dist/792x528/gazette/preview.png">X3</a><br>
 <sub>Tonight's reading as a newspaper front page, with a headline written from your stats.</sub>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%">
 <a href="dist/800x480/word-of-the-day/preview.png"><img src="dist/800x480/word-of-the-day/preview.png" width="180" alt="Word of the day"></a><br>
 <b>Word of the day</b><br><code>word-of-the-day</code> · <a href="dist/792x528/word-of-the-day/preview.png">X3</a><br>
@@ -115,8 +127,6 @@ book page: on the reader they sit on whatever page you were reading.
 <b>Departures</b><br><code>departures</code> · <a href="dist/792x528/departures/preview.png">X3</a><br>
 <sub>A split-flap board of your hours read, streak and minutes this week, with the book that's next.</sub>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="25%">
 <a href="dist/800x480/finished-ticket/preview.png"><img src="dist/800x480/finished-ticket/preview.png" width="180" alt="Finished-book ticket"></a><br>
 <b>Finished-book ticket</b><br><code>finished-ticket</code> · <a href="dist/792x528/finished-ticket/preview.png">X3</a><br>
