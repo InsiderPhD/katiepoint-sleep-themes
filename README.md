@@ -205,7 +205,7 @@ A folder copied straight from `themes/` has no fonts in it (the build adds Inter
 or add `fonts/Inter-Regular.ttf` and `fonts/Inter-Bold.ttf` to the folder first.
 
 The format reference (every attribute, value, expression and limit) is
-[docs/sleep-themes/README.md](https://github.com/InsiderPhD/crosspoint-reader/blob/master/docs/sleep-themes/README.md)
+[docs/sleep-themes/README.md](https://github.com/InsiderPhD/katiepoint/blob/master/docs/sleep-themes/README.md)
 in the firmware repo. To add yours to the store, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## How this repo is built
